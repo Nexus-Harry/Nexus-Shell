@@ -9,5 +9,6 @@ it has a bug where there is a place where taskbar should have been but now hidde
 # Screenshots
 ![screenshot 1](screenshot1.png)
 ![screenshot 2](screenshot2.png)
-![screenshot 2](screenshot3.png)
-![screenshot 2](screenshot4.png)
+![screenshot 3](screenshot3.png)
+this is how it looks when an app is open with taskbar on bottom
+![screenshot 4](screenshot4.png)
